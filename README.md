@@ -129,7 +129,9 @@ Vous pouvez ouvrir une [issue](https://github.com/LennyFlx/dict_gestion_docs/iss
 
 **DICT Gestion**
 
-Développé par la Régie des Eaux DLVAgglo.
+Développé par la Régie des Eaux DLVAgglo.  
+  
+<img src="docs/assets/images/logo-regie-dlva.png" alt="Régie des Eaux de DLVAgglo" width="220">
 
 [Documentation officielle](https://lennyflx.github.io/dict_gestion_docs/)
 
