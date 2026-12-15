@@ -1,0 +1,57 @@
+
+[project]
+site_url = "https://lennyflx.github.io/dict_gestion_docs/"
+repo_url = "https://github.com/LennyFlx/dict_gestion_docs"
+repo_name = "DICT Gestion - Documentation"
+site_name = "DICT Gestion - Documentation"
+site_description = "Guide d’utilisation de DICT Gestion pour QGIS"
+docs_dir = "docs"
+site_dir = "site"
+extra_css = ["stylesheets/extra.css"]
+
+nav = [
+    { "Accueil" = "index.md" },
+
+    { "PRISE EN MAIN" = [
+        { "Présentation du plugin" = "presentation.md" },
+        { "Installation et configuration" = "installation-et-configuration.md" },
+        { "Découverte de l’interface" = "decouverte-de-l-interface.md" },
+        { "Traitement d'une déclaration" = "traitement-declaration.md" },
+    ] },
+    { "FONCTIONNALITÉS COMPLÉMENTAIRES" = [
+        { "Sauvegarde des déclarations" = "sauvegarde-des-declarations.md" },
+        { "Envoi par email" = "envoi-par-email.md" },
+        { "Export StaR-DT (Beta)" = "export-stardt.md" }
+    ] },
+
+    { "COMPRENDRE LE PLUGIN" = [
+        { "Détection des réseaux et génération des folios" = "detection-des-reseaux-et-generation-des-folios.md" },
+        { "Structure de la couche de suivi" = "structure-couche-de-suivi.md" },
+    ] },
+    { "RESSOURCES" = [
+        { "Gabarits" = "gabarits.md"},
+    ] },
+    { "ASSISTANCE" = [
+        { "Dépannage" = "depannage.md" },
+    ] },
+]
+
+[project.theme]
+language = "fr"
+logo = "assets/images/logo.svg"
+
+features = [
+    "navigation.footer",
+    "navigation.sections",
+    "navigation.expand",
+    "navigation.top",
+]
+
+[project.markdown_extensions]
+attr_list = {}
+md_in_html = {}
+
+[project.theme.palette]
+scheme = "default"
+primary = "blue"
+accent = "light blue"

@@ -1,0 +1,56 @@
+[dir="ltr"] .md-typeset blockquote {
+  border-left-color: #3b82f6;
+  color: #3b82f6;
+}
+
+:root > * {
+    --md-primary-fg-color: #1E3A5F;
+    --md-accent-fg-color: #3675B9;
+    --md-typeset-a-color: #3675B9;
+}
+
+/* Header */
+.md-header {
+    background-color: #1e3a5f;
+    color: #ffffff;
+}
+
+/* Barre de recherche dans le header */
+.md-header .md-search__button {
+    background-color: #ffffff20;
+    color: #ffffff;
+    border: 1px solid #ffffff30;
+    border-radius: 8px;
+}
+
+.md-header .md-search__button::before {
+    background-color: #ffffff
+}
+
+/* Survol */
+.md-header .md-search__button:hover {
+    background-color: #ffffff35;
+}
+
+/* Icône de recherche */
+.md-header .md-search__button svg {
+    color: #ffffff;
+    fill: currentColor;
+}
+
+/* Cartes de navigation */
+.md-typeset .grid.cards > ul > li {
+    background-color: #f5f8fc;
+    border: 1px solid #dce4ef;
+    border-top: 4px solid #3675b9;
+    border-radius: 12px;
+    padding: 20px;
+    transition: all 0.2s ease;
+}
+
+/* Survol des cartes */
+.md-typeset .grid.cards > ul > li:hover {
+    border-color: #3675b9;
+    box-shadow: 0 4px 12px rgba(30, 58, 95, 0.1);
+    transform: translateY(-3px);
+}
